@@ -86,6 +86,8 @@ h1 { font-size: clamp(3.55rem, 7.2vw, 7.35rem); min-height: 2em; }
 details { border-bottom: 1px solid #b4d9ef50; }
 summary { min-height: 44px; padding: .62rem .25rem; }
 details p { padding: 0 .25rem .8rem; }
+.faq { display: grid; gap: .4rem; }
+.faq details { border: 1px solid var(--glass-border); border-radius: 4px; padding-inline: .6rem; background: #081d28b8; }
 .workshop label { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .55rem; margin: 0 .8rem .75rem 0; }
 select { min-height: 44px; color: white; border: 1px solid #b4d9ef80; border-radius: .5rem; padding: .35rem .5rem; background: #102a43; }
 .examples { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr)); gap: .5rem; }
@@ -181,7 +183,7 @@ h1, h2, .journey h2 { font-family: "IM Fell English", Georgia, serif; letter-spa
 
 .waypoint-links { display: flex; align-items: center; gap: clamp(12px,3vw,54px); }
 .waypoint-links .landfall-name { margin: 0; }
-#main-deck h2 { max-width: 8ch; font-size: clamp(3rem, 6.5vw, 5.8rem); }
+#main-deck h2 { max-width: 11ch; font-size: clamp(3rem, 6.5vw, 5.8rem); }
 .scene:not(#docking) { padding-bottom: max(92px,11vh); }
 .scene .eyebrow { font-weight: 400; }
 @media (min-width: 851px) {
